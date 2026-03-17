@@ -6,14 +6,39 @@ In this project, your task to build a workflow for making, and firing pottery, a
 
 ## Setup
 
+### Cloning the Repository
+
+To download this project to your local machine, open your terminal and run:
+
 ```sh
-cd hairy-potter
+git clone https://github.com/Evening-Cohort-32/Hairy-Potter-Josiahmullen.git
+cd Hairy-Potter-Josiahmullen
+```
+
+### Installing Dependencies
+
+Once inside the project directory, install the required packages:
+
+```sh
+npm install
+```
+
+### Running the Project
+
+```sh
 cd src
-code .
 ```
 
 1. Run the `serve` command to start the web server.
 1. Open the URL provided by `serve` in your browser.
+
+> **Optional:** If you are using Visual Studio Code, you can open the project with `code .` from the project root.
+
+### Running Tests
+
+```sh
+npm test
+```
 
 ## Requirements
 
