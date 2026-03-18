@@ -1,4 +1,4 @@
-import { makePottery } from "../src/scripts/PotteryWheel.js"
+import { makePottery } from "../src/scripts/potterywheel.js"
 
 describe("Creating pottery", () => {
     const piece = makePottery("Mug", 10, 8)

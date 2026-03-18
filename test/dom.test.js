@@ -1,5 +1,5 @@
 import { PotteryList } from "../src/scripts/PotteryList.js"
-import { makePottery } from "../src/scripts/PotteryWheel.js"
+import { makePottery } from "../src/scripts/potterywheel.js"
 import { firePottery } from "../src/scripts/Kiln.js"
 import { toSellOrNotToSell } from "../src/scripts/PotteryCatalog.js"
 

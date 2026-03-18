@@ -1,4 +1,4 @@
-import { makePottery } from "../src/scripts/PotteryWheel.js"
+import { makePottery } from "../src/scripts/potterywheel.js"
 import { firePottery } from "../src/scripts/Kiln.js"
 
 describe("Firing the pottery in the kiln that is too hot", () => {

@@ -17,3 +17,46 @@ h1,h2,h3,h4,h5,h6 {
   font-family: "Patua One", serif;
   letter-spacing: 2px;
 }
+
+.pottery { 
+	border: 1px solid #ddd;
+	padding: 12px;
+	margin: 8px 0;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.pottery__image {
+	width: 120px;
+	height: 84px;
+	object-fit: cover;
+	border-radius: 6px;
+	border: 1px solid #ccc;
+}
+
+.pottery__shape {
+	margin: 0;
+}
+
+.pottery__properties {
+	color: #666;
+}
+
+.pottery__price {
+	font-weight: bold;
+}
+
+.pottery__sell-button {
+	margin-left: auto;
+	background: #2b8a3e;
+	color: white;
+	border: none;
+	padding: 8px 12px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.pottery__sell-button:hover {
+	background: #236b2f;
+}
